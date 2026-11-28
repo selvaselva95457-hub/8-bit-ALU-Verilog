@@ -44,5 +44,13 @@ The ALU performs eight arithmetic and logical operations based on a 3-bit opcode
 ## Hardware Implementation
 Functional simulation and synthesis were completed using software tools. Physical FPGA board testing has not been performed.
 
+## Simulation Waveform
+
+![ALU Simulation Waveform](alu_waveform.png)
+
+## RTL Viewer Schematic
+
+![ALU RTL Viewer](alu_rtl_viewer.png)
+
 ## Author
 Santhosh N
